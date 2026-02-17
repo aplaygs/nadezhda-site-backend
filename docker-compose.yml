@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: nadezhda_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: strapi
+      POSTGRES_PASSWORD: strapi_password
+      POSTGRES_DB: nadezhda_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - nadezhda-db-data:/var/lib/postgresql/data
+
+volumes:
+  nadezhda-db-data:
+    name: nadezhda-db-data
