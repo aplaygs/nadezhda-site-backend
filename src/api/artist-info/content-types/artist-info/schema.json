@@ -1,0 +1,36 @@
+{
+  "kind": "singleType",
+  "collectionName": "artist_infos",
+  "info": {
+    "singularName": "artist-info",
+    "pluralName": "artist-infos",
+    "displayName": "ArtistInfo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "shortBio": {
+      "type": "text"
+    },
+    "fullBio": {
+      "type": "blocks"
+    },
+    "mainPhoto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}
