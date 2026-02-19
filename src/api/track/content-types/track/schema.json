@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tracks",
+  "info": {
+    "singularName": "track",
+    "pluralName": "tracks",
+    "displayName": "Track"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "string"
+    },
+    "audioFile": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "isPopular": {
+      "type": "boolean"
+    },
+    "music_release": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::music-release.music-release",
+      "inversedBy": "tracks"
+    }
+  }
+}
